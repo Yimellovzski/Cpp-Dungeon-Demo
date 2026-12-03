@@ -1,0 +1,8 @@
+bedroom
+100
+1
+Rusty Key
+1
+2
+Dagger
+Map
